@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+.red-x{
+    color: red;
+    text-decoration: none;
+}
+
+.Title{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: black;
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+    color: white;
+    z-index: 10;
+}
+
+.Title img{
+    position: absolute;
+    left: 10px;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+}
+
+.Games{
+    position: absolute;
+    left: 300px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+
+.About{
+    position: absolute;
+    left: 430px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.Nav{
+  position: absolute;
+  text-decoration: none;
+  color: white;
+}
+
+.Nav:hover{
+  cursor: pointer;
+  color: red;
+}
+
+.Acc img{
+    position: absolute;
+    align-items: center;
+    height: 60px;
+    width: 60px;
+    left: 1490px;
+    top: 10px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+  }
+
+.logo {
+  position: absolute;
+  left: 100px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.logo h1 {
+  margin: 0;
+}
+
+.logo:hover {
+  cursor: pointer;
+}
+
+ .genre-section {
+  padding: 20px 80px;
+}
+
+.genre-title {
+  color: white;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.game-card {
+  background: #111;
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.game-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.logo {
+  position: absolute;
+  left: 100px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.logo h1 {
+  margin: 0;
+}
+
+.logo:hover {
+  cursor: pointer;
+}
+
+body{
+  padding-top: 100px;
+}
+
+.game-card {
+  position: relative;
+  background: #111;
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.game-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.game-title {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 2;
+}
+
+.game-card:hover::after {
+  opacity: 1;
+}
+
+.game-card:hover .game-title {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.game-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.game-link{
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
