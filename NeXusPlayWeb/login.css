@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+.red-x{
+    color: red;
+    text-decoration: none;
+}
+
+.Title{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: black;
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+    color: white;
+    z-index: 10;
+}
+
+.Title img{
+    position: absolute;
+    left: 10px;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+}
+
+.Reviews{
+    position: absolute;
+    left: 300px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+  
+}
+
+
+.Games{
+    position: absolute;
+    left: 450px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+
+.About{
+    position: absolute;
+    left: 585px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.Nav{
+  position: absolute;
+  text-decoration: none;
+  color: white;
+}
+
+.Nav:hover{
+  cursor: pointer;
+  color: red;
+}
+
+.Acc img{
+    position: absolute;
+    align-items: center;
+    height: 60px;
+    width: 60px;
+    left: 1490px;
+    top: 10px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+  }
+
+.logo {
+  position: absolute;
+  left: 100px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.logo h1 {
+  margin: 0;
+}
+
+.logo:hover {
+  cursor: pointer;
+}
+
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-box{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 440px;
+    height: 480px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.login-header{
+    text-align: center;
+    margin: 20px 0 40px 0;
+}
+
+.login-header header{
+ color:#333;
+ font-size: 30px;
+ font-weight: 600;
+}
+
+.input-box .input-field{
+    width: 100%;
+    height: 60px;
+    font-size: 17px;
+    padding: 0 25px;
+    margin-bottom: 15px;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0px 5px 10px 1px rgba(0,0,0, 0.05);
+    outline:none;
+    transition: .3s;
+} 
+
+::placeholder{
+    font-weight: 500;
+    color: #222
+}
+
+.input-field:focus{
+    width:105%;
+}
+
+.forgot{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+section{
+    display:flex;
+    align-items: center;
+    font-size: 14px;
+    color:#555;
+}
+
+#check{
+    margin-right: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.sign-up-link a:hover,
+.forgot a:hover{
+    text-decoration: underline;
+}
+
+
+section a{
+ color: #555
+}
+
+.input-submit{
+    position: relative;
+}
+
+.submit-btn{
+    width:100%;
+    height:60px;
+    background:#222;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.submit-btn:hover{
+    background: #000;
+    transform: scale(1.05,1);
+}
+.sign-up-link{
+    text-align: center;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.sign-up-link a{
+    color: #1a0101;
+    font-weight: 600;
+}
+
+.input-submit label{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    color: #fff;
+    -webkit-transform:translate(-50%, -50%);
+    -ms-transform:translate(-50%, -50%);
+    transform:translate(-50%, -50%);
+    cursor: pointer;
+}

@@ -1,0 +1,354 @@
+*{
+    margin: 0;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+.red-x{
+    color: red;
+    text-decoration: none;
+}
+
+.Title{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: black;
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+    color: white;
+    z-index: 10;
+}
+
+.Title img{
+    position: absolute;
+    left: 25px;
+    align-items: center;
+    height: 75px;
+    width: 75px;
+}
+
+.Games{
+    position: absolute;
+    left: 300px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+
+.About{
+    position: absolute;
+    left: 430px;
+    top: 31px;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.Nav{
+  position: absolute;
+  text-decoration: none;
+  color: white;
+}
+
+.Nav:hover{
+  cursor: pointer;
+  color: red;
+}
+
+.Acc img{
+    position: absolute;
+    align-items: center;
+    height: 60px;
+    width: 60px;
+    left: 1490px;
+    top: 10px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+  }
+
+.logo {
+  position: absolute;
+  left: 100px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.logo h1 {
+  margin: 0;
+}
+
+.logo:hover {
+  cursor: pointer;
+}
+
+.game-hero {
+  position: relative;
+  display: flex;
+  gap: 40px;
+  padding: 40px 80px;
+  color: white;
+  background: url("Winds.jpg") center/cover no-repeat;
+  min-height: 600px;
+  margin-top: 80px;
+}
+
+.game-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); 
+  z-index: 1;
+}
+
+.game-info {
+  max-width: 40%;
+  position: relative;
+  z-index: 2;
+}
+
+.media {
+  position: relative;
+  z-index: 2;
+}
+
+.game-info h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.game-info p{
+    margin-top: 25px;
+    font-size: 22px;
+
+}
+
+.subtitle {
+  font-size: 20px;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.media {
+  flex: 1;
+}
+
+.video-box {
+  background: white;
+  aspect-ratio: 16 / 9;  
+  max-width: 420px;      
+  margin: 0 auto 20px;   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.img-box {
+  background: white;
+  aspect-ratio: 16 / 9;   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+}
+
+#cart-icon {
+    position: absolute;
+    top: 5px; 
+    left: 1410px;
+    width: 65px;
+    height: 65px;
+    cursor: pointer;
+    
+}
+
+#cart-count {
+    display: none; 
+    position: absolute;
+    top: 5px;
+    left: 1465px; 
+    background: red;
+    color: white;
+    font-size: 14px;
+    border-radius: 50%;
+    padding: 2px 6px;
+}
+
+.purchase-section {
+    margin-top: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buy-now {
+    background: #ff0000;
+    color: white;
+    border: 2px solid black;
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.buy-now:hover {
+    background: #ff0000;
+}
+
+.add-cart-btn {
+    background: black;
+    color: white;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.add-cart-btn:hover {
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+.price {
+    margin-top: 12px;
+    font-size: 25px;
+    color: #7CFC00; 
+}
+
+.add-cart-btn.disabled {
+    background: black;
+    color: #fafafa;
+    cursor: not-allowed;
+}
+
+#cart-modal{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.cart-box{
+  background: #111;
+  width: 400px;
+  max-height: 500px;
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  overflow-y: auto;
+}
+
+.cart-box h2{
+  margin-bottom: 15px;
+}
+
+.cart-item{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #7fff00;
+}
+
+.cart-summary{
+  margin-top: 20px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.cart-total{
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#checkout-btn{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #7fff00;
+  color: black;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#checkout-btn:hover{
+  background: #9bff3d;
+}
+
+#close-cart{
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  cursor: pointer;
+}
+

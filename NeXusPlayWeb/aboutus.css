@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.about-us{
+    padding: 80px 0px;  
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.felx{
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 20px;
+}
+
+.about-us h2{ 
+font-size: 45px; 
+margin-bottom: 20px; 
+color: #333;
+}
+
+.about-us h3{ 
+font-size: 22px; 
+color: #888;
+margin-bottom : 5px; 
+}
+
+
+.about-us p{ 
+margin-bottom: 20px;
+color: black;
+font-size: 18px;
+line-height: 1.5;
+}
+

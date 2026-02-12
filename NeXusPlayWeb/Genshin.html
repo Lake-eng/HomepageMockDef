@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genshin Impact</title>
+    <link rel="stylesheet" href="Genshin.css">
+    <script src="Genshin.js"></script>
+</head>
+<body>
+    <div class="Title">
+        <img src="NexusNewLogo.png">
+        <a href="auto.html" class="logo">
+            <h1>Ne<span class="red-x">X</span>usPlay</h1>
+        </a>
+        <a href="Games.html" class="Nav Games"><h3>Games</h3></a>
+        <a href="Abou.html" class="Nav About"><h3>About us</h3></a>
+         <div class="Acc">
+            <img src="Cart.png" id="cart-icon" alt="Cart">
+            <img src="WhiteUser.png">
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+    
+    <div class="game-hero">
+        <div class="game-info">
+            <h1>Genshin Impact</h1>
+            <h2 class="subtitle">About the game</h2>
+            <p class="description">
+                A free-to-play open-world action RPG by HoYoverse set in the fantasy world of Teyvat. Players explore vast regions, complete quests, solve puzzles, and fight enemies using a team of characters with different elemental powers. The game features real-time combat, anime-inspired visuals, and a story that unfolds through updates.
+            </p>
+            
+            <div class="purchase-section">
+    <div class="buttons">
+        <button class="buy-now">Buy now</button>
+        <button class="add-cart add-cart-btn" data-game="Genshin Impact">Add to cart</button>
+    </div>
+    <div class="price">₱349.99</div>
+</div>
+
+        </div>
+
+        <div class="media">
+            <div class="video-box">
+                <video src="Gen1.mp4" controls></video>
+            </div>
+            
+            <div class="image-grid">
+                <div class="img-box"><img src="Gen2.jpg" alt="Screenshot 1"></div>
+                <div class="img-box"><img src="Gen3.jpg" alt="Screenshot 2"></div>
+                <div class="img-box"><img src="Gen4.jpg" alt="Screenshot 3"></div>
+                <div class="img-box"><img src="Gen5.jpg" alt="Screenshot 4"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="">
+    </div>
+
+    <div id="cart-modal">
+  <div class="cart-box">
+    <h2>Your Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-summary">
+      <div class="cart-total">
+        Total: ₱<span id="cart-total">0.00</span>
+      </div>
+
+      <button id="checkout-btn">Checkout</button>
+      <button id="close-cart">Close</button>
+    </div>
+  </div>
+</div>
+    
+</body>
+</html>
